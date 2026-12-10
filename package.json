@@ -6,13 +6,15 @@
   "scripts": {
     "test": "node --test test/",
     "test:e2e": "node tools/e2e-fixtures.mjs && node test/e2e/run.e2e.mjs && node test/e2e/about.e2e.mjs && node test/e2e/perf.e2e.mjs",
-    "dev": "wrangler dev",
-    "deploy": "wrangler deploy",
-    "sprites": "python3 tools/slice-sprites.py"
+    "dev": "cf dev",
+    "deploy": "cf deploy",
+    "sprites": "python3 tools/slice-sprites.py",
+    "build": "cf build"
   },
   "devDependencies": {
+    "cf": "^1.0.0",
     "puppeteer-core": "^25.9.0",
-    "wrangler": "^4.97.0"
+    "wrangler": "^4.172.1"
   },
   "type": "module"
 }
